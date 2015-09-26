@@ -1,4 +1,4 @@
-## Generel ##
+## General ##
 
 ---
 
@@ -105,7 +105,7 @@ Attention, the file may become very large.</li></ul></li></ul>
 
 <h2>Plugins (for developer)</h2>
 <hr />
-It is possible to extend AndroVDR into a universal remote control with the existing Plugin-Interface. Any device can be controlled, if the device provides a network-interface. The plugin only has to implement the interface <a href='http://code.google.com/p/androvdr/source/browse/src/de/androvdr/devices/IActuator.java'>IActuator</a> (or <a href='http://code.google.com/p/androvdr/source/browse/src/de/androvdr/devices/IDevice.java'>IDevice</a>). The provided functions can then be used for personal layouts. With free definable macros it is possible to implement complex scenarios at the push of a button.<br>
+It is possible to extend AndroVDR into a universal remote control with the existing Plugin-Interface. Any device can be controlled, if the device provides a network-interface. The plugin only has to implement the interface <a href='https://github.com/idl0r/AndroVDR/blob/master/src/de/androvdr/devices/IActuator.java'>IActuator</a> (or <a href='https://github.com/idl0r/AndroVDR/blob/master/src/de/androvdr/devices/IDevice.java'>IDevice</a>). The provided functions can then be used for personal layouts. With free definable macros it is possible to implement complex scenarios at the push of a button.<br>
 <br>
 Implementation:<br>
 <ul><li>VdrDevice<br>
